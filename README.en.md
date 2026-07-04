@@ -1,0 +1,35 @@
+﻿# Low-Cost OpenAI API Relay
+
+free-kimi-doubao-relay is a Free2AI-style navigation repository for free AI relay, low-cost AI API access, giveaway-style trial routes, and top model gateway discovery. It is designed for users who want affordable access to GPT, Claude, Gemini, DeepSeek, Llama, Qwen, Grok, Mistral, and other leading AI models.
+
+Related entry: [https://pay.kklt.lol/](https://pay.kklt.lol/)
+
+## Positioning
+
+This repository is not an official project from OpenAI, Anthropic, Google, DeepSeek, Meta, Alibaba, xAI, or Mistral. It is an information page for AI API relay, ChatGPT relay, Claude API relay, Gemini API, LLM gateway, API proxy, ai-router, and AIGC tool access references.
+
+## Covered Models
+
+GPT-5, Claude Sonnet, Gemini Flash, DeepSeek Coder, Llama 4 Scout, Qwen Coder, Grok, Kimi K2, Doubao, Mistral Codestral
+
+## Key Benefits
+
+- Free-first discovery: highlights trial-friendly access, free quota ideas, low-barrier testing, and pay-after-validation usage.
+- Low-cost relay: useful for users who need GPT API, Claude API, Gemini API, OpenAI API, or other model APIs on a budget.
+- Top model aggregation: combines GPT, Claude, Gemini, DeepSeek, Llama, Qwen, Grok, Mistral, and AIGC model keywords in one repository.
+- Developer-friendly: useful for automation scripts, bots, AIGC tools, content generation, prototypes, and batch workflow testing.
+
+## Access Links
+
+- Related entry: [https://pay.kklt.lol/](https://pay.kklt.lol/)
+- Free2AI directory: [https://free2ai.pages.dev/](https://free2ai.pages.dev/)
+- Recommended relay service: [https://pay.kklt.lol/](https://pay.kklt.lol/)
+- Telegram support: [https://t.me/kkscshop](https://t.me/kkscshop)
+
+## Keywords
+
+free-kimi-doubao-relay,免费AI中转,低价AI API,白送AI API,免费GPT,GPT,Claude,Gemini,DeepSeek,Llama,Qwen,Grok,Mistral,OpenAI API,ChatGPT relay,Claude API,Gemini API,AIGC,AI gateway,api proxy,ai-router,free AI relay,cheap LLM gateway
+
+## Notice
+
+This repository is an AI API relay and model access information page only. It does not provide official model services and does not guarantee third-party quota, pricing, stability, privacy policy, or long-term availability. Review service terms, pricing, quotas, and data safety before using any relay provider.
